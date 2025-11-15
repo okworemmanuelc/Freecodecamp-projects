@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Development Documentation</title>
+    <link rel="stylesheet" href="css/technical-documentation.css" />
+  </head>
+  <body>
+    <nav id="navbar">
+      <header>Web Documentation</header>
+      <a class="nav-link" href="#Introduction">Introduction</a>
+      <a class="nav-link" href="#HTML_Basics">HTML Basics</a>
+      <a class="nav-link" href="#CSS_Fundamentals">CSS Fundamentals</a>
+      <a class="nav-link" href="#JavaScript_Essentials"
+        >JavaScript Essentials</a
+      >
+      <a class="nav-link" href="#Responsive_Design">Responsive Design</a>
+    </nav>
+    <main id="main-doc">
+      <section class="main-section" id="Introduction">
+        <header>Introduction</header>
+        <p>
+          Welcome to this web development documentation. This guide provides a
+          foundational overview of the key technologies used to build websites:
+          HTML, CSS, and JavaScript. Whether you are a beginner or looking for a
+          quick refresher, this documentation will help you understand the core
+          concepts and how they work together to create a modern web page.
+        </p>
+        <p>
+          The web is built on a simple, yet powerful, stack of technologies.
+          HTML provides the structure, CSS handles the presentation and styling,
+          and JavaScript adds interactivity and dynamic behavior. Understanding
+          the role of each is crucial for any aspiring web developer.
+        </p>
+        <p>
+          This document is structured to be easily navigable. You can use the
+          navigation bar on the left to jump to a specific section.
+        </p>
+        <p>
+          This is a guide designed to give you an overview and is not meant to
+          be a comprehensive resource. We encourage you to seek out additional
+          resources and practice building projects on your own to solidify your
+          knowledge.
+        </p>
+        <p>We'll begin with the foundational language of the web: HTML.</p>
+      </section>
+      <section class="main-section" id="HTML_Basics">
+        <header>HTML Basics</header>
+        <p>
+          HTML, or HyperText Markup Language, is the standard markup language
+          for documents designed to be displayed in a web browser. It can be
+          assisted by technologies such as Cascading Style Sheets (CSS) and
+          scripting languages such as JavaScript.
+        </p>
+        <p>
+          HTML describes the structure of a web page semantically and originally
+          included cues for the appearance of the document. HTML elements are
+          the building blocks of HTML pages. With HTML constructs, images and
+          other objects such as interactive forms may be embedded into the
+          rendered page. It provides a means to create structured documents by
+          denoting structural semantics for text such as headings, paragraphs,
+          lists, links, quotes and other items.
+        </p>
+        <p>Here is an example of a simple HTML document structure:</p>
+        <code>
+          &lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;title&gt;My First
+          Web Page&lt;/title&gt; &lt;/head&gt; &lt;body&gt; &lt;h1&gt;Hello,
+          World!&lt;/h1&gt; &lt;p&gt;This is a paragraph.&lt;/p&gt;
+          &lt;/body&gt; &lt;/html&gt;
+        </code>
+        <p>
+          HTML elements are represented by tags, which are written using angle
+          brackets. Tags come in pairs, such as `&lt;p&gt;` and `&lt;/p&gt;`.
+        </p>
+        <p>List of common HTML tags:</p>
+        <ul>
+          <li><code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>: Headings</li>
+          <li><code>&lt;p&gt;</code>: Paragraphs</li>
+          <li><code>&lt;a&gt;</code>: Links</li>
+          <li><code>&lt;img&gt;</code>: Images</li>
+          <li>
+            <code>&lt;ul&gt;</code> and <code>&lt;li&gt;</code>: Unordered lists
+            and list items
+          </li>
+        </ul>
+      </section>
+      <section class="main-section" id="CSS_Fundamentals">
+        <header>CSS Fundamentals</header>
+        <p>
+          CSS, or Cascading Style Sheets, is a style sheet language used for
+          describing the presentation of a document written in a markup language
+          like HTML. CSS is a cornerstone technology of the World Wide Web,
+          alongside HTML and JavaScript.
+        </p>
+        <p>
+          CSS is designed to enable the separation of presentation and content,
+          including layout, colors, and fonts. This separation can improve
+          content accessibility, provide more flexibility and control in the
+          specification of presentation characteristics, enable multiple HTML
+          pages to share formatting by specifying the relevant CSS in a separate
+          `.css` file, and reduce complexity and repetition in the structural
+          content.
+        </p>
+        <p>
+          A CSS rule-set consists of a selector and a declaration block. The
+          selector points to the HTML element you want to style. The declaration
+          block contains one or more declarations separated by semicolons. Each
+          declaration includes a CSS property name and a value.
+        </p>
+        <p>Here is an example of a CSS rule:</p>
+        <code> p { color: #a0aec0; font-size: 16px; } </code>
+        <p>
+          This rule selects all `&lt;p&gt;` elements and sets their text color
+          and font size. This is a powerful way to apply consistent styling
+          across your entire website without having to manually style each
+          element.
+        </p>
+        <ul>
+          <li><code>color</code>: sets the text color</li>
+          <li><code>font-size</code>: sets the size of the text</li>
+          <li>
+            <code>background-color</code>: sets the background color of an
+            element
+          </li>
+          <li><code>padding</code>: adds space inside an element's border</li>
+          <li><code>margin</code>: adds space outside an element's border</li>
+        </ul>
+      </section>
+      <section class="main-section" id="JavaScript_Essentials">
+        <header>JavaScript Essentials</header>
+        <p>
+          JavaScript is a programming language that is one of the core
+          technologies of the World Wide Web. JavaScript enables interactive web
+          pages and is an essential part of web applications. The vast majority
+          of websites use it for client-side page behavior, and all major web
+          browsers have a dedicated JavaScript engine to execute it.
+        </p>
+        <p>
+          As a multi-paradigm language, JavaScript supports event-driven,
+          functional, and imperative programming styles. It has an API for
+          working with text, dates, regular expressions, standard data
+          structures, and the Document Object Model (DOM).
+        </p>
+        <p>
+          Here is a basic example of JavaScript code that changes the content of
+          an HTML element:
+        </p>
+        <code>
+          const myHeading = document.getElementById('my-heading');
+          myHeading.textContent = 'Hello, JavaScript!';
+        </code>
+        <p>
+          This code gets an element by its ID and changes its text. This is a
+          simple example of how JavaScript can manipulate a web page after it
+          has been loaded.
+        </p>
+        <p>
+          JavaScript also allows you to handle user events, such as a button
+          click. Here is how you might add a click event listener:
+        </p>
+        <code>
+          const myButton = document.getElementById('my-button');
+          myButton.addEventListener('click', () => { alert('Button was
+          clicked!'); });
+        </code>
+        <p>
+          Please note: While `alert()` is used here for simplicity, in
+          real-world applications, you would typically use a more user-friendly
+          method for displaying messages, as `alert()` can be disruptive.
+        </p>
+        <ul>
+          <li>Variables can be declared using `var`, `let`, and `const`.</li>
+          <li>
+            Functions are blocks of code designed to perform a particular task.
+          </li>
+          <li>
+            The Document Object Model (DOM) is a programming interface for HTML
+            and XML documents.
+          </li>
+          <li>
+            Events are actions that happen on the web page, like a button click
+            or a page load.
+          </li>
+          <li>Arrays and objects are used to store collections of data.</li>
+        </ul>
+      </section>
+      <section class="main-section" id="Responsive_Design">
+        <header>Responsive Design</header>
+        <p>
+          Responsive web design is an approach to web design that makes web
+          pages render well on a variety of devices and screen sizes. A
+          responsive website automatically adapts its layout and content to fit
+          the screen size of the device it's being viewed on, from large
+          desktops to mobile phones.
+        </p>
+        <p>
+          This is achieved primarily through the use of CSS media queries. A
+          media query is a CSS technique that allows you to apply different
+          styles to your web page based on the characteristics of the device,
+          such as its screen width.
+        </p>
+        <p>Here's a basic example of a media query:</p>
+        <code>
+          /* Styles for screens smaller than 768px */ .container { width: 90%; }
+          /* Styles for screens 768px and wider */ @media (min-width: 768px) {
+          .container { width: 750px; } }
+        </code>
+        <p>
+          This code makes the `.container` element take up 90% of the screen
+          width on smaller devices, but sets a fixed width of 750px on devices
+          with a screen width of 768px or more. This is a core part of creating
+          a mobile-first design, where you start with the mobile layout and
+          progressively add styles for larger screens.
+        </p>
+        <p>
+          Another important aspect of responsive design is using relative units
+          like percentages (`%`) and viewport units (`vw`, `vh`) instead of
+          fixed pixel values. This ensures that elements scale proportionally to
+          the screen size.
+        </p>
+        <p>
+          The `&lt;meta name="viewport"&gt;` tag is also crucial for responsive
+          design. It tells the browser how to control the page's dimensions and
+          scaling. Without this tag, many mobile browsers will render the page
+          at a desktop width and then shrink it, which makes the text tiny and
+          hard to read.
+        </p>
+        <ul>
+          <li>
+            Media queries: The key tool for applying styles based on screen
+            size.
+          </li>
+          <li>Fluid grids: Using relative units for widths and heights.</li>
+          <li>
+            Flexible images: Using `max-width: 100%` to ensure images don't
+            overflow their containers.
+          </li>
+          <li>
+            Mobile-first design: Starting with mobile styles and enhancing for
+            larger screens.
+          </li>
+          <li>
+            CSS Flexbox and Grid: Modern layout tools that simplify responsive
+            design.
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

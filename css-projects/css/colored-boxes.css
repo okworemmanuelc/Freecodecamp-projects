@@ -1,0 +1,29 @@
+body {
+    background-color: #f4f4f4;
+}
+
+
+
+.color-box {
+    width: 150px;
+    height: 150px;
+    display: inline-block;
+    margin: 24px;
+}
+
+.color1 {
+    background-color: #f453de;
+}
+
+.color2 {
+    background-color: rgb(84, 122, 86);
+}
+.color3 {
+    background-color: midnightblue;
+}
+.color4 {
+    background-color: hsl(184, 45%, 62%);
+}
+.color5 {
+    background-color: rgb(76, 25, 255);
+}

@@ -1,0 +1,132 @@
+
+
+body {
+    font-family: "Arial", sans-serif;
+    margin: 4rem auto;
+}
+
+.container {
+    padding: 16px;
+    width: 80vw;
+    margin: 20px auto;
+    background-color: white;
+    box-shadow: 0 4px 8px gray;
+}
+
+.title {
+    text-align: center;
+    color: darkgreen;
+}
+
+label {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+label::after {
+    content: ":";
+}
+
+form {
+    margin: 0 auto;
+}
+
+input:not(input[type="radio"]) {
+    display: block;
+    padding: 8px;
+    width: calc(100% - 20px); 
+    margin-bottom: 24px;
+    margin-top: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+select{
+    border: 1px solid black;
+    width: 100%;
+    padding: 8px;
+    margin: 8px auto;
+    border-radius: 5px;
+}
+
+
+button {
+    display: block;
+}
+
+fieldset {
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+legend {
+    color: darkgreen;
+}
+
+input:valid, 
+select:valid, 
+textarea:valid {
+    border: 1px solid green;
+}
+
+input:invalid, 
+select:invalid, 
+textarea:invalid {
+    border: 1px solid red;
+}
+
+input:focus,
+textarea:focus{
+    border: 1px solid blue;
+}
+
+input:first-of-type{
+    background-color: antiquewhite;
+}
+
+
+
+#message {
+    display: block;
+    width: calc(100% - 10px);
+    margin-bottom: 20px;
+    padding: 8px;
+}
+
+.radio-group input {
+    display: inline-block;
+    margin: 10px 5px;
+}
+
+.radio-group input[type="radio"]:checked {
+    border: 1px solid darkgreen;
+    background-color: darkgreen;
+    box-shadow: 0 4px 8px gray;
+}
+
+#part-time:checked + label {
+    color: darkgreen;
+}
+#full-time:checked + label {
+    color: darkgreen;
+}
+
+button {
+    width: 100%;
+    background-color: darkgreen;
+    color: white;
+    padding: 18px;
+    border: none;
+    border-radius: 8px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+button:hover {
+    width: 100%;
+    background-color: white;
+    border: 1px solid darkgreen;
+    color: darkgreen;
+    transform: scaleX(0.99);
+}

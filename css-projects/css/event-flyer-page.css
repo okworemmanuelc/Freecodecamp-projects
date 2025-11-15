@@ -1,0 +1,23 @@
+
+
+
+body {
+    font-family: sans-serif;
+    padding: 50px 0;
+    width: 70vw;
+    min-height: calc(100vh - 100px);
+    margin: 0 auto;
+    text-align: center;
+    border: 2px solid blue;
+}
+
+hr {
+    width: 60%;
+    border: 2px solid black;
+}
+
+section {
+    margin: 4rem 0;
+    width: 30%;
+    display: inline-block;
+}

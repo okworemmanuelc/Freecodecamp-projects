@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>House Illustration</title>
+    <!-- Tailwind CSS is loaded from a CDN for a clean, responsive design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* General body styling for the background and font */
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #add8e6; /* Light blue sky */
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden; /* Prevent scroll bars */
+      }
+
+      /* Main container for the house, positioned relative to the body */
+      .house-container {
+        position: relative;
+        width: 500px;
+        height: 500px;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+      }
+
+      /* The grassy ground */
+      .ground {
+        position: absolute;
+        bottom: 0;
+        width: 100vw; /* Take up the full viewport width */
+        height: 200px;
+        background-color: #38761d; /* Green color */
+        z-index: 1; /* Ensure it's behind the house body */
+      }
+
+      /* The main house body */
+      .house-body {
+        position: absolute;
+        bottom: 100px;
+        width: 300px;
+        height: 250px;
+        background-color: #f08080; /* Light pink/salmon color */
+        border: 2px solid #92542a;
+        z-index: 2; /* In front of the ground */
+      }
+
+      /* The roof of the house, a trapezoid shape */
+      .roof {
+        position: absolute;
+        bottom: 350px;
+        width: 380px; /* Wider than the house body */
+        height: 120px;
+        background-color: #92542a; /* Darker brown for the roof border */
+        z-index: 3;
+        /* Create the trapezoid shape with CSS */
+        border-bottom: 100px solid #f08080;
+        border-left: 40px solid transparent;
+        border-right: 40px solid transparent;
+        box-sizing: border-box;
+      }
+
+      /* The diamond pattern on the roof, using gradients */
+      .roof-pattern {
+        position: absolute;
+        bottom: 350px;
+        width: 380px;
+        height: 120px;
+        z-index: 4;
+        /* Reusing the diamond gradient technique from the previous example */
+        background-image: repeating-linear-gradient(
+            45deg,
+            #92542a 0px,
+            #92542a 2px,
+            transparent 2px,
+            transparent 24px
+          ),
+          repeating-linear-gradient(
+            -45deg,
+            #92542a 0px,
+            #92542a 2px,
+            transparent 2px,
+            transparent 24px
+          );
+        background-size: 24px 24px;
+        /* Create the trapezoid shape with CSS */
+        border-bottom: 100px solid transparent;
+        border-left: 40px solid transparent;
+        border-right: 40px solid transparent;
+        box-sizing: border-box;
+      }
+
+      /* A shared style for the two windows */
+      .window {
+        position: absolute;
+        top: 50px;
+        width: 80px;
+        height: 100px;
+        background-color: #ffffe0; /* Light yellow for window glass */
+        border: 2px solid #92542a; /* Brown window frame */
+        z-index: 3;
+      }
+
+      /* Specific positions for the left and right windows */
+      .window-left {
+        left: 20px;
+      }
+      .window-right {
+        right: 20px;
+      }
+
+      /* The main door */
+      .door {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100px;
+        height: 150px;
+        background-color: #d3d3d3; /* Light gray door */
+        border: 2px solid #92542a;
+        z-index: 3;
+      }
+
+      /* The door knob */
+      .door-knob {
+        position: absolute;
+        top: 70px;
+        right: 15px;
+        width: 15px;
+        height: 15px;
+        background-color: #92542a;
+        border-radius: 50%;
+      }
+
+      /* The welcome mat */
+      .welcome-mat {
+        position: absolute;
+        bottom: 95px;
+        width: 150px;
+        height: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: #c1e1c1; /* Pale green color */
+        border: 2px solid #92542a;
+        z-index: 4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .welcome-text {
+        color: black;
+        font-size: 10px;
+        font-weight: bold;
+        font-style: italic;
+      }
+
+      /* A chimney on the roof */
+      .chimney {
+        position: absolute;
+        top: 20px;
+        right: 80px;
+        width: 30px;
+        height: 60px;
+        background-color: #92542a;
+        z-index: 5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="ground"></div>
+    <div class="house-container">
+      <div class="house-body">
+        <div class="window window-left"></div>
+        <div class="window window-right"></div>
+        <div class="door">
+          <div class="door-knob"></div>
+        </div>
+      </div>
+      <div class="roof"></div>
+      <div class="roof-pattern"></div>
+      <div class="welcome-mat">
+        <span class="welcome-text">WELCOME</span>
+      </div>
+      <div class="chimney"></div>
+    </div>
+  </body>
+</html>

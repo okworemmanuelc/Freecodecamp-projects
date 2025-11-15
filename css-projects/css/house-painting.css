@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: lightblue;
+}
+
+#house {
+    box-sizing: content-box;
+    position: relative;
+    margin: 100px auto;
+    width: 500px;
+    height: 400px;
+    background-color: rgb(255, 194, 113);
+    border: 4px solid saddlebrown;
+}
+
+#chimney {
+    position: absolute;
+    border: 5px solid;
+    background-color: aliceblue;
+    height: 60px;
+    top: -60px;
+    left: 350px;
+    width: 80px;
+    z-index: -1;
+}
+
+.chimney-layer {
+    width: 100%;
+    height: 15px;
+    background-color: aliceblue;
+    border: 1px solid black;
+}
+
+#roof {
+            position: absolute;
+            top: -0px; /* Position above the house body */
+            left: -0; /* Extend slightly past the house walls */
+            width: 500px;
+            height: 120px;
+            background-color: transparent;
+            /* This creates the diagonal mesh pattern for the tiles */
+            background-image:
+                repeating-linear-gradient(45deg, #8B4513 0, #8B4513 5px, transparent 2px, transparent 20px),
+                repeating-linear-gradient(-45deg, #8B4513 0, #8B4513 5px, transparent 2px, transparent 20px);
+            border: 5px solid #8B4513;
+        }
+
+ #window-1 {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    box-sizing: content-box;
+    background-color: aliceblue;
+    top: 170px;
+    left: 50px;
+    width: 100px;
+    height: 70px;
+    border: 4px solid saddlebrown;
+ }
+
+ #window-2 {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    box-sizing: content-box;
+    background-color: aliceblue;
+    top: 170px;
+    left: 350px;
+    width: 100px;
+    height: 70px;
+    border: 4px solid saddlebrown;
+ }
+
+ .window-frame {
+    height: 70px;
+    width: 4px;
+    background-color: saddlebrown;
+ }
+
+ #door {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 10px;
+    position: absolute;
+    bottom: 0;
+    left: 195px;
+    width: 120px;
+    height: 200px;
+    background-color: aliceblue;
+    border: 4px solid saddlebrown;
+ }
+
+ .door-knob {
+    width: 20px;
+    height: 20px;
+    background-color: saddlebrown;
+    border-radius: 50%;
+ }
+
+ .grass {
+    position: absolute;
+    top: 350px;
+    width: 100vw;
+    height: 300px;
+    background-color: green;
+    z-index: -1;
+ }

@@ -1,0 +1,51 @@
+body {
+    background: linear-gradient(80deg, rgb(40, 123, 249), rgb(3, 230, 255));
+    font-family: sans-serif;
+}
+
+.form-container {
+    background-color: #ffffff;
+    width: 60vw;
+    min-width: 300px;
+    margin: 4rem auto;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 0 20px 0 rgba(34, 87, 210, .75);
+}
+
+h2 {
+    text-align: center;
+    color: rgb(2, 65, 159);
+}
+
+label {
+    display: block;
+    margin: 2rem auto;
+    color: #000000;
+}
+
+input, textarea {
+    width: 100%;
+    margin-top: .5rem;
+    min-height: 2.5rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+button {
+    display: block;
+    font-size: 1.5em;
+    width: 100%;
+    height: 3.5rem;
+    background-color: rgb(2, 65, 159);
+    color: white;
+    cursor: pointer;
+    transition: .2s;
+    border-radius: 8px;
+
+}
+button:hover {
+    background-color: rgb(3, 230, 255);
+    color: #000000;
+
+}

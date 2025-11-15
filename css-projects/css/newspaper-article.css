@@ -1,0 +1,58 @@
+html {
+    font-size: 24px;
+}
+
+body {
+    background-color: rgba(215, 255, 242, 0.573);
+}
+
+.newspaper {
+    box-sizing: border-box;
+    padding: 1rem;
+    background-color: white;
+    margin: 100px auto;
+    box-shadow: 2px 2px 8px 0 rgba(128, 128, 128, 0.36);
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    width: 60vw;
+    height: 100vh;
+}
+
+.date {
+    text-align: center;
+}
+
+.name {
+    text-align: center;
+    font-size: 2rem;
+    font-family: 'Times New Roman', serif;
+}
+
+.name, .author {
+    text-transform: uppercase;
+}
+
+.headline {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.sub-headline {
+    font-weight: 100;
+    font-size: 1.5em;
+    font-style: italic;
+}
+
+.author {
+    font-weight: 700;
+}
+
+.text {
+    text-indent: 20px;
+    line-height: 2em;
+}
+
+.text::first-letter {
+    font-size: 2em;
+    font-weight: bold;
+}
